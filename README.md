@@ -40,4 +40,4 @@ python3 -m unittest discover -s tests
 
 ## License
 
-MIT（发布前可自行改）
+MIT
