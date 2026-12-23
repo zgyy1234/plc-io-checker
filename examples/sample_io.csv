@@ -1,0 +1,9 @@
+address,signal,station,module,note
+X100,StartButton,1,InputModule,fictional example
+X101,StopButton,1,InputModule,fictional example
+X102,DoorClosed,1,InputModule,fictional example
+X103,,1,InputModule,spare
+Y100,MotorRun,1,OutputModule,fictional example
+Y101,WarningLamp,1,OutputModule,fictional example
+I0.0,PhotoSensor,2,InputModule,fictional example
+Q0.0,ValveOpen,2,OutputModule,fictional example
